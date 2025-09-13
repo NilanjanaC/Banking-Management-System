@@ -1,0 +1,6 @@
+@CreditCardService.WebApi_HostAddress = http://localhost:5105
+
+GET {{CreditCardService.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,138 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.userprefs
+
+# Mono Auto Generated Files
+mono_crash.*
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# Visual Studio
+.vs/
+.vsscc
+*.vssscc
+*.scc
+
+# Rider
+.idea/
+*.sln.iml
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# DotCover
+*.dotCover
+
+# NCrunch
+*.ncrunch*
+.*crunch*.local.xml
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Azure Pipelines
+.azure-pipelines/
+
+# Publish
+publish/
+out/
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+# NuGet v3's project.json files produces this folder
+**/.nuget/
+
+# Entity Framework
+*.dbmdl
+*.jfm
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NUNIT
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# xUnit
+*.xml
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+_coverage/
+coverage*.json
+lcov.info
+
+# StyleCop
+StyleCopReport.xml
+
+# Reports
+*.report.xml
+*.report.html
+
+# LocalDB
+*.mdf
+*.ldf
+
+# SQL Server files
+*.mdf
+*.ldf
+*.ndf
+
+# Dotnet watch
+**/node_modules/
+**/bower_components/
+
+# Others
+*.DS_Store
+*.AppleDouble
+*.LSOverride
+ehthumbs.db
+Icon?
+Thumbs.db
+desktop.ini
+
+# Rider
+.idea/
+*.sln.iml
+
+# JetBrains
+.idea/
+*.idea/
+*.sln.iml
+
+# Temporary files
+~$*
+*.tmp
+*.temp
+
+# Mac
+.DS_Store
+
+# Windows image file caches
+ehthumbs.db
+Thumbs.db
+
+# Windows shortcuts
+*.lnk
